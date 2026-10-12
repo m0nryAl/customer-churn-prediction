@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data files
+data/*
+!data/.gitkeep
+
+# Model artifacts
+*.cbm
+*.pkl
+*.pickle
+*.joblib
+*.onnx
+
+# Optuna / experiment artifacts
+optuna.db
+*.sqlite3
+mlruns/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
